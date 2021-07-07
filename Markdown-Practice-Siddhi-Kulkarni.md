@@ -22,7 +22,7 @@
 4. ### Type in desired Domain Name -> Select out of paid or free domain suggestions
    > Choose your Domain Name out of available options
 
-![Choose Domain Name](https://images.app.goo.gl/B1JqrH6sZxtjKc6o9)
+![Select desired Domain Name](https://github.com/Siddhi2789/Word-Weavers/blob/main/2.JPG)
 
 5. ### Choose a WordPress Plan -> Select out of paid suggestions or opt to start free
    Select a plan with features relevant to your hosting and end requirement.
@@ -32,12 +32,10 @@
 
 7. ### Scroll down to 'Launch your site'
 
-![Launch Site on WordPress](https://images.app.goo.gl/PXQDoHCYwYFdsYFTA)
 
 8. ### Scroll to the Menu on the Left -> Click on 'Site' -> Select Pages -> Add as per requirement 
    > Start creating Pages for your blogs
 
-![Creating Pages on WordPress](https://images.app.goo.gl/TcdJuCKD2XDUfNLE9)
 
 9. ### Select out of available layouts or Use a Blank Layout -> Use Portfolio Layout -> Publish
     > Curate the desired layout for your pages before publishing
@@ -49,7 +47,6 @@
 11. ### Scroll to the menu on the Left -> Click on 'Menus' -> 'Create New Menu' -> Select Primary
     > Create Header Menu as per Pages Designed by giving it a name and adding relevant Pages
     
-![Create Primary Menu on WordPress](https://images.app.goo.gl/GjifBMjiYKfBBcJE8)
 
 Technical Writing assignment by:
 
