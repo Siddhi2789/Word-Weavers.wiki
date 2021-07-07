@@ -31,7 +31,7 @@
    > Follow the steps on the Site Setup list to give an identity to your site.
 
 7. ### Scroll down to 'Launch your site'
-
+![Launch your WordPress Site](https://github.com/Siddhi2789/Word-Weavers/blob/main/3.JPG)
 
 8. ### Scroll to the Menu on the Left -> Click on 'Site' -> Select Pages -> Add as per requirement 
    > Start creating Pages for your blogs
@@ -54,7 +54,7 @@ Technical Writing assignment by:
 ---|---|---|
 |Siddhi Kulkarni|B00068|2021|
 
-
+Project by [Education & Career Times](https://ect.co.in/)
 
 
 
