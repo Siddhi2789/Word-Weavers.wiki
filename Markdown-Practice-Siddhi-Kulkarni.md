@@ -4,12 +4,13 @@
 ![Publishing a Blog on WordPress](https://github.com/Siddhi2789/Word-Weavers/blob/main/stephen-phillips-hostreviews-co-uk-zs98a0DtKL4-unsplash.jpg)
 
 **What this document will help with**
-* Creating a WordPress Account
+* [How to create an account with WordPress](#How-to-create-an-account-with-WordPress)
 * Selecting a Domain Name & Plan
 * Creating Blog Pages
 * Creating Menus on the Blog
 * Launching the Blog
 
+## How to create an account with WordPress
 1. ### Go to [Wordpress.com](https://wordpress.com/) -> Start your Website -> Enter Email ID, Username and Password
    > Register yourself on WordPress by going to creating an account.
 
