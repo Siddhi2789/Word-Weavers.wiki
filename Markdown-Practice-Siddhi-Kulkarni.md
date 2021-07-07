@@ -49,7 +49,8 @@
     > Create Header Menu as per Pages Designed by giving it a name and adding relevant Pages
     
 ## Launching your Blog
-11. ###'Launch your site'
+11. ###Click on 'Launch your site'
+
 ![Launch your WordPress Site](https://github.com/Siddhi2789/Word-Weavers/blob/main/3.JPG)
 
 
