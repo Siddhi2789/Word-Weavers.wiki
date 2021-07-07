@@ -53,9 +53,9 @@
 
 Technical Writing assignment by:
 
-|Batch| Name | Year | 
+| Name | Batch | Year | 
 ---|---|---|
-|B00068|Siddhi|2021|
+|Siddhi Kulkarni|B00068|2021|
 
 
 
