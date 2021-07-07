@@ -3,41 +3,59 @@
 
 ![WordPress Blog](https://images.app.goo.gl/St2FKVXLSLHGkCrt8)
 
-1. ### Go to Wordpress.com -> Start your Website -> Enter Email ID, Username and Password
-   Register yourself on WordPress by creating an account
+**Table of Contents**
+* Create a WordPress Account
+* Select a Domain Name & Plan
+* Create Blog Pages
+* Create Menus on your Blog
+* Launch your Blog
+
+1. ### Go to [Wordpress.com](https://wordpress.com/) -> Start your Website -> Enter Email ID, Username and Password
+   > Register yourself on WordPress by going to creating an account.
 
 2. ### Go to your Mailbox -> Open Mail from WordPress Team -> Click to verify email ID
-   Verify your email address by opening the email sent by the WordPress team.
+   > Verify your email address by opening the email sent by the WordPress team.
 
 3. ### Products -> Blog
    Then click on 'Start your Blog'
 
 4. ### Type in desired Domain Name -> Select out of paid or free domain suggestions
-   Choose your Domain Name out of available options
+   > Choose your Domain Name out of available options
+
+![Choose Domain Name](https://images.app.goo.gl/B1JqrH6sZxtjKc6o9)
 
 5. ### Choose a WordPress Plan -> Select out of paid suggestions or opt to start free
    Select a plan with features relevant to your hosting and end requirement.
 
 6. ### Select a blog name -> Give a Tagline (Optional) -> Create a Logo (Optional)
-   Follow the steps on the Site Setup list to give an identity to your site.
+   > Follow the steps on the Site Setup list to give an identity to your site.
 
 7. ### Scroll down to 'Launch your site'
 
-7. ### Scroll to the Menu on the Left -> Click on 'Site' -> Select Pages -> Add as per requirement 
-   Start creating Pages for your blogs
+![Launch Site on WordPress](https://images.app.goo.gl/PXQDoHCYwYFdsYFTA)
 
-8. ### Select out of available layouts or Use a Blank Layout -> Use Portfolio Layout -> Publish
-   Curate the desired layout for your pages before publishing
+8. ### Scroll to the Menu on the Left -> Click on 'Site' -> Select Pages -> Add as per requirement 
+   > Start creating Pages for your blogs
 
-9.  ### Scroll to the Menu on the Left -> Click on 'Design'-> Click on 'Customise'
-    Start creating a Menu with the help of Pages created
+![Creating Pages on WordPress](https://images.app.goo.gl/TcdJuCKD2XDUfNLE9)
+
+9. ### Select out of available layouts or Use a Blank Layout -> Use Portfolio Layout -> Publish
+    > Curate the desired layout for your pages before publishing
+
+10. ### Scroll to the Menu on the Left -> Click on 'Design'-> Click on 'Customise'
+    > Start creating a Menu with the help of Pages created
 
 
-10. ### Scroll to the menu on the Left -> Click on 'Menus' -> 'Create New Menu' -> Select Primary
-    Create Header Menu as per Pages Designed by giving it a name and adding relevant Pages
+11. ### Scroll to the menu on the Left -> Click on 'Menus' -> 'Create New Menu' -> Select Primary
+    > Create Header Menu as per Pages Designed by giving it a name and adding relevant Pages
     
+![Create Primary Menu on WordPress](https://images.app.goo.gl/GjifBMjiYKfBBcJE8)
 
+Technical Writing assignment by:
 
+|Batch| Name | Year | 
+---|---|---|
+|B00068|Siddhi|2021|
 
 
 
