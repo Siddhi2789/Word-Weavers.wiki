@@ -1,7 +1,7 @@
 # Publishing a Blog on WordPress
 ## Step by step guide to creating a blog on WordPress for the new users
 
-![WordPress Blog](https://images.app.goo.gl/St2FKVXLSLHGkCrt8)
+![Publishing a Blog on WordPress](https://github.com/Siddhi2789/Word-Weavers/blob/main/stephen-phillips-hostreviews-co-uk-zs98a0DtKL4-unsplash.jpg)
 
 **What this document will help with**
 * Creating a WordPress Account
