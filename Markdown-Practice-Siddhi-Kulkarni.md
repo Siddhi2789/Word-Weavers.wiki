@@ -54,6 +54,7 @@ Technical Writing assignment by:
 ---|---|---|
 |Siddhi Kulkarni|B00068|2021|
 
+For review regarding the assignment, kindly [connect via mail](mailto:siddhi.kulkarni2789@gmail.com) to Siddhi 
 Project by [Education & Career Times](https://ect.co.in/)
 
 
