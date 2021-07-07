@@ -3,12 +3,12 @@
 
 ![WordPress Blog](https://images.app.goo.gl/St2FKVXLSLHGkCrt8)
 
-**Table of Contents**
-* Create a WordPress Account
-* Select a Domain Name & Plan
-* Create Blog Pages
-* Create Menus on your Blog
-* Launch your Blog
+**What this document will help with**
+* Creating a WordPress Account
+* Selecting a Domain Name & Plan
+* Creating Blog Pages
+* Creating Menus on the Blog
+* Launching the Blog
 
 1. ### Go to [Wordpress.com](https://wordpress.com/) -> Start your Website -> Enter Email ID, Username and Password
    > Register yourself on WordPress by going to creating an account.
